@@ -1,0 +1,16 @@
+{
+  "short_name": "GreenApple",
+  "name": "Green Apple Chat Preet",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/888/888841.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#075e54",
+  "display": "standalone",
+  "scope": "/",
+  "theme_color": "#075e54"
+}
